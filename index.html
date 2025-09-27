@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Katekisasi: Iman Kristen dan Teknologi Digital</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #4a6741 0%, #6b8e5a 100%);
+            color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            border-left: 5px solid #6b8e5a;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .section h2 {
+            color: #4a6741;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .section h3 {
+            color: #5a7c50;
+            font-size: 1.3em;
+            margin: 25px 0 15px 0;
+        }
+
+        .bible-verse {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            font-style: italic;
+            border-left: 4px solid #6b8e5a;
+            margin: 15px 0;
+        }
+
+        .example-box {
+            background: #e8f5e8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 1px solid #c3e6c3;
+        }
+
+        .danger-box {
+            background: #ffeaa7;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #fdcb6e;
+        }
+
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #856404;
+        }
+
+        .discussion-questions {
+            background: #e3f2fd;
+            padding: 25px;
+            border-radius: 10px;
+            border: 2px solid #90caf9;
+        }
+
+        .discussion-questions ol {
+            counter-reset: question-counter;
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .discussion-questions li {
+            counter-increment: question-counter;
+            margin: 12px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 6px;
+            position: relative;
+            padding-left: 45px;
+        }
+
+        .discussion-questions li::before {
+            content: counter(question-counter);
+            position: absolute;
+            left: 15px;
+            top: 10px;
+            background: #2196f3;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .assignment {
+            background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px dashed #ffc107;
+            margin-top: 20px;
+        }
+
+        .assignment-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .assignment-option {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #ff9800;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 25px;
+            background: #4a6741;
+            color: white;
+            border-radius: 10px;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .assignment-options {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .icon {
+            font-size: 1.2em;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📖 Materi Katekisasi Calon Sidi</h1>
+            <p>Iman Kristen dan Teknologi di Era Digital & AI</p>
+        </div>
+
+        <div class="section">
+            <h2>1. <span class="icon">🧠</span>Allah Memberi Akal Budi dan Kreativitas</h2>
+            
+            <div class="bible-verse">
+                "Alkitab mengatakan bahwa manusia diciptakan segambar dengan Allah (Kej. 1:28). Itu artinya kita punya akal, perasaan, dan kekuatan untuk mengembangkan dunia ini."
+            </div>
+            
+            <p>Ilmu pengetahuan & teknologi adalah <span class="highlight">anugerah Allah</span> yang lahir dari akal budi manusia.</p>
+            <p><strong>Tujuan utama:</strong> agar hidup manusia lebih sejahtera, saling menolong, menjaga ciptaan Allah, dan memuliakan Tuhan.</p>
+
+            <div class="example-box">
+                <h3>💡 Contoh Nyata:</h3>
+                <ul>
+                    <li><strong>Teknologi komunikasi:</strong> kita bisa video call dengan saudara jauh</li>
+                    <li><strong>Teknologi medis:</strong> operasi bisa lebih aman karena alat modern</li>
+                    <li><strong>Teknologi pendidikan:</strong> belajar online lewat Google Classroom atau Zoom</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>2. <span class="icon">⚖️</span>Berkat dan Bahaya Teknologi</h2>
+            
+            <div class="bible-verse">
+                "Alkitab mengingatkan bahwa manusia bebas, tapi juga terbatas (Kej. 2:15-17). Jika salah gunakan teknologi, akibatnya bisa berbahaya."
+            </div>
+
+            <h3>✅ Berkat Teknologi:</h3>
+            <ul>
+                <li>Internet memudahkan mencari informasi</li>
+                <li>Media sosial mempercepat komunikasi</li>
+                <li>AI bisa membantu pelayanan gereja (chatbot untuk renungan, analisis data kehadiran jemaat)</li>
+            </ul>
+
+            <div class="danger-box">
+                <h3>⚠️ Bahaya Teknologi:</h3>
+                <ul>
+                    <li><strong>Bom atom (Hiroshima, Nagasaki)</strong> → teknologi dipakai untuk menghancurkan</li>
+                    <li><strong>Chernobyl, Lumpur Lapindo</strong> → kesalahan teknis menimbulkan bencana</li>
+                    <li><strong>Media Sosial</strong> → hoaks, cyberbullying, kecanduan game/scrolling tanpa henti</li>
+                    <li><strong>AI</strong> → deepfake, plagiarisme, penyebaran berita palsu</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>3. <span class="icon">📱</span>Media & AI di Kehidupan Remaja</h2>
+            
+            <p>Menurut diskursus media & AI, ada perubahan besar di era digital:</p>
+            
+            <ul>
+                <li><strong>Media & AI membentuk opini:</strong> apa yang muncul di TikTok, Instagram, atau YouTube bisa mempengaruhi cara pandang kita</li>
+                <li><strong>Algoritma & filter bubble:</strong> media hanya menampilkan konten sesuai kebiasaan kita → bisa bikin terjebak dalam gelembung informasi</li>
+                <li><strong>AI bisa membantu pelayanan:</strong> membuat renungan harian otomatis, mengelola data jemaat, atau bahkan menjawab pertanyaan iman dasar</li>
+            </ul>
+
+            <div class="example-box">
+                <h3>📊 Contoh Nyata untuk Remaja:</h3>
+                <ul>
+                    <li>AI di YouTube/Spotify → rekomendasikan lagu sesuai selera</li>
+                    <li>AI di TikTok/IG → bikin kita betah scrolling berjam-jam</li>
+                    <li><strong>Risiko:</strong> kita bisa terjebak hanya di satu jenis konten, sulit melihat perspektif lain</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>4. <span class="icon">✝️</span>Sikap Iman Kristen terhadap Teknologi</h2>
+            
+            <p>Gereja mengajarkan bahwa teknologi itu <span class="highlight">tidak netral</span> → tergantung cara manusia menggunakannya.</p>
+            
+            <h3>Orang Kristen dipanggil untuk:</h3>
+            <ol>
+                <li><strong>Mensyukuri akal budi</strong> sebagai anugerah Tuhan</li>
+                <li><strong>Menggunakan teknologi demi kebaikan bersama:</strong> kesejahteraan, pelayanan, menjaga martabat manusia</li>
+                <li><strong>Mengembangkan teknologi dengan kasih:</strong> mengasihi Allah, sesama, dan alam semesta</li>
+                <li><strong>Berhati-hati</strong> terhadap penyalahgunaan → jangan sampai teknologi menjauhkan kita dari Tuhan</li>
+            </ol>
+
+            <div class="example-box">
+                <h3>🎯 Contoh Sikap Bijak untuk Calon Sidi:</h3>
+                <ul>
+                    <li>Pakai HP untuk belajar Alkitab lewat aplikasi, bukan hanya main game</li>
+                    <li>Gunakan media sosial untuk berbagi inspirasi iman, bukan menghina orang</li>
+                    <li>Memakai AI (seperti ChatGPT) untuk belajar, tapi tetap kritis dan tidak asal copy-paste</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>5. <span class="icon">💬</span>Pertanyaan Diskusi untuk Calon Sidi</h2>
+            
+            <div class="discussion-questions">
+                <ol>
+                    <li>Menurut kalian, apakah teknologi selalu baik? Mengapa?</li>
+                    <li>Pernahkah kalian merasa kecanduan media sosial atau game? Bagaimana cara mengatasinya?</li>
+                    <li>Kalau ada teman menyebarkan berita hoaks di WhatsApp/Instagram, apa yang sebaiknya kita lakukan?</li>
+                    <li>Bagaimana cara kita sebagai remaja Kristen menggunakan teknologi untuk memuliakan Tuhan?</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>6. <span class="icon">🙏</span>Penutup</h2>
+            
+            <p>Iman Kristen mengajarkan bahwa teknologi adalah <span class="highlight">alat</span>, bukan tujuan.</p>
+            
+            <ul>
+                <li>Jika dipakai dengan benar, teknologi menjadi <strong>berkat</strong></li>
+                <li>Jika salah gunakan, teknologi bisa jadi <strong>bencana</strong></li>
+                <li>Karena itu, kita perlu <strong>iman yang dewasa</strong>, supaya dalam dunia digital dan AI ini, kita tetap hidup sesuai firman Tuhan:</li>
+            </ul>
+
+            <div class="bible-verse">
+                "Segala sesuatu yang kamu perbuat, perbuatlah dengan segenap hatimu seperti untuk Tuhan" (Kolose 3:23)
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>7. <span class="icon">🎨</span>Tugas Kreatif untuk Calon Sidi</h2>
+            
+            <p>Sebagai wujud nyata bagaimana iman Kristen dihubungkan dengan teknologi, setiap calon sidi diminta membuat <strong>konten sederhana</strong>. Pilih salah satu:</p>
+
+            <div class="assignment">
+                <div class="assignment-options">
+                    <div class="assignment-option">
+                        <h4>📹 Video Singkat (≤1 menit)</h4>
+                        <p><strong>Platform:</strong> TikTok/Instagram Reels</p>
+                        <p><strong>Tema:</strong> <em>"Menggunakan Teknologi untuk Memuliakan Tuhan"</em></p>
+                        <p>Bisa berupa video ajakan, doa singkat, atau ilustrasi sehari-hari (misalnya: jangan hoaks, gunakan gadget dengan bijak).</p>
+                    </div>
+                    
+                    <div class="assignment-option">
+                        <h4>🎨 Infografis Sederhana</h4>
+                        <p><strong>Tools:</strong> Canva</p>
+                        <p><strong>Tema:</strong> <em>"Tips Bijak Pakai Media Sosial bagi Remaja Kristen"</em></p>
+                        <p>Bisa berisi 3–5 poin praktis dengan desain menarik.</p>
+                    </div>
+                    
+                    <div class="assignment-option">
+                        <h4>📊 Slide Presentasi Mini</h4>
+                        <p><strong>Format:</strong> 3–4 halaman</p>
+                        <p><strong>Tema:</strong> <em>"AI dan Iman Kristen: Berkat dan Tantangan"</em></p>
+                        <p>Bisa dipresentasikan di kelas atau dibagikan ke teman lain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>"Karena itu, saudara-saudara, demi kemurahan Allah aku menasihatkan kamu, supaya kamu mempersembahkan tubuhmu sebagai persembahan yang hidup, yang kudus dan yang berkenan kepada Allah: itu adalah ibadahmu yang sejati." - Roma 12:1</p>
+        </div>
+    </div>
+</body>
+</html>
